@@ -1,0 +1,123 @@
+/* -------- PALLETE -------- */
+:root {
+    --bg: #0f172a;
+    --text: #e2e8f0;
+    --card-bg: rgba(255, 255, 255, 0.06);
+    --border-glow: #38bdf8;
+    --accent: #38bdf8;
+    --accent-hover: #0ea5e9;
+}
+
+/* -------- MODO CLARO -------- */
+.light-mode {
+    --bg: #f3f4f6;
+    --text: #1f2937;
+    --card-bg: rgba(255, 255, 255, 0.7);
+    --border-glow: #0ea5e9;
+}
+
+/* -------- GENERAL -------- */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    text-align: center;
+    padding: 40px;
+    transition: 0.3s ease-in-out;
+}
+
+.title {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+    text-shadow: 0 0 12px var(--border-glow);
+}
+
+.subtitle {
+    opacity: 0.8;
+    margin-bottom: 35px;
+}
+
+/* -------- TARJETA DE CONVERSIÓN -------- */
+.glass-card {
+    width: 330px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+
+    background: var(--card-bg);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.25);
+
+    transition: 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
+}
+
+/* -------- INPUT -------- */
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 20px 0;
+    border-radius: 10px;
+
+    border: 1px solid rgba(255,255,255,0.25);
+    background: rgba(255,255,255,0.1);
+    color: var(--text);
+}
+
+input::placeholder {
+    color: #94a3b8;
+}
+
+/* -------- BOTONES -------- */
+button {
+    width: 95%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+    color: white;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    filter: brightness(1.2);
+    transform: scale(1.02);
+}
+
+/* Botón de cambio de modo */
+.theme-btn {
+    width: auto;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* -------- RESULTADOS -------- */
+.results {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(56, 189, 248, 0.15);
+    border-left: 3px solid var(--accent);
+    font-weight: bold;
+    animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Glow opcional */
+.option-glow {
+    box-shadow: 0 0 15px var(--border-glow);
+}
